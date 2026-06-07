@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Allow README files
+!README*.md
+
+# Allow .gitignore itself
+!.gitignore
+
+# Explicitly ignore backups
+*.backup
+README.md.backup
