@@ -1,12 +1,41 @@
-# Ignore everything by default
-*
-
-# Allow README files
-!README*.md
-
-# Allow .gitignore itself
-!.gitignore
-
-# Explicitly ignore backups
+# Backups and temporary files
 *.backup
-README.md.backup
+*.bak
+*.swp
+*~
+
+# Local settings and tool files
+.claude/
+.codex
+docs/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Node modules
+node_modules/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
