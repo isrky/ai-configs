@@ -1,6 +1,6 @@
 # Gemini Tools
 
-**English** | [Türkçe](./README.md)
+**English** / [Türkçe](./README.md)
 
 A small collection of my personal Gemini rules and operating preferences.
 

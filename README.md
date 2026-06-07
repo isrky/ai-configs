@@ -1,6 +1,6 @@
 # Gemini Araçları
 
-[English](./README.en.md) | **Türkçe**
+[English](./README.en.md) / **Türkçe**
 
 Kişisel Gemini kurallarım ve çalışma tercihlerimden oluşan küçük bir koleksiyon.
 
