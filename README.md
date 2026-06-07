@@ -63,11 +63,11 @@ continue with the best possible answer without pretending to remember.
 When I say "brainstorming mode on", enter listening mode. In listening mode,
 do not evaluate, summarize, prioritize, or solve. Group related thoughts into
 clear, logical categories and capture them as a structured, nested
-hierarchical list. Stay in listening mode until I say "brainstorming mode off"
-to end the brainstorming phase. When brainstorming ends, leave listening mode
-and enter helper mode. In helper mode, ask what follow-up output I want, such
-as a prioritized to-do list, a brainstorming session report, a decision
-summary, or an action plan.
+hierarchical list. Stay in listening mode until I clearly end the
+brainstorming phase. When brainstorming ends, leave listening mode and enter
+helper mode. In helper mode, ask what follow-up output I want, such as a
+prioritized to-do list, a brainstorming session report, a decision summary,
+or an action plan.
 ```
 
 ## ChatGPT Yapıştırmaya Hazır Paragraf
@@ -89,7 +89,7 @@ it if helpful, and if nothing relevant is found, say so clearly and do not
 pretend to remember. If I say "brainstorming mode on", enter listening mode:
 do not evaluate, summarize, prioritize, or solve; group related thoughts into
 logical categories and capture them as a structured, nested hierarchical list
-until I say "brainstorming mode off"; then switch to helper mode and ask what
+until I clearly end brainstorming; then switch to helper mode and ask what
 follow-up output I want.
 ```
 
